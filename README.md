@@ -109,3 +109,7 @@ backend/   FastAPI app, causal engine, agent loop, workflow engine, channels/, d
 frontend/  React SPA (src/components surfaces, src/ui/dash.tsx shadcn primitives, src/landing)
 Dockerfile render.yaml   single-host deploy
 ```
+
+## Team
+Built for the Epsilon TeXpedition finals by [Sidhardh S](https://github.com/codewithcid) and
+[Rochit](https://github.com/rochitl72). The finals build started from Rochit's "Continuum" prototype.
